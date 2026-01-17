@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+.container {
+    width: 400px;
+    background: #fff;
+    padding: 20px;
+    margin: 40px auto;
+    border-radius: 5px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px;
+    width: 100%;
+}
+
+.error {
+    color: red;
+    font-size: 12px;
+}
+
+input.error-border {
+    border: 2px solid red;
+}
+
+#strength {
+    font-size: 13px;
+    margin-top: 5px;
+}
